@@ -8,5 +8,10 @@ The goal of this iteration is to improve the quality of an app by adding the end
 * Navigations are now improved.
 * Appearance on the result page is now improved.
 ## Features
-
+* Voting is allowed between the published date and the end date, and if the end date is not set, so voting is allowed at any time.
+* If going to http://localhost:8000/, it will redirect to http://localhost:8000/polls/.
+* On the polls detail page, users now can click back to the list of polls to go back to the polls list page.
+* On the voting results page, users now can click back to the list of polls to go back to the polls list page.
+* Visitors can only vote for one time.
+* Visitors can now view poll results without voting first.
 ## Acceptance Criteria
