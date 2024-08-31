@@ -6,7 +6,7 @@ The goal of this iteration is to improve the quality of an app by adding the end
 * is_published and can_vote methods have been implemented.
 * Write a test for is_published and can_vote methods, and these two methods have been tested.
 * Navigations are now improved.
-* Appearance in the result page is now improved.
+* Appearance on the result page is now improved.
 ## Features
 
 ## Acceptance Criteria
