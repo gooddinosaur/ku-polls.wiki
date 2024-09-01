@@ -15,3 +15,10 @@ The goal of this iteration is to improve the quality of an app by adding the end
 * Visitors can only vote for one time.
 * Visitors can now view poll results without voting first.
 ## Acceptance Criteria
+* Polls can vote only between the published date and the end date.
+* `is_published` works correctly
+* `can_vote` works correctly
+* The navigation is good, if it goes to the base URL of the website, it will redirect them to the polls index page.
+* The polls detail page and voting results page now have a working “Back to List of Polls” button.
+* Visitors can view the results of each poll without voting first with no errors.
+* The appearance of the voting results page is improved.
