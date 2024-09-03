@@ -3,6 +3,7 @@ Welcome to the ku-polls wiki!
 - [Vision Statement](wiki/Vision-Statement)
 - [Requirements](wiki/Requirements)
 - [Project Plan](wiki/Project-Plan)
+- [Domain Model](wiki/Domain-Model)
 ## Iteration plans
 - [Iteration 1 Plan](wiki/Iteration-1-Plan)
 - [Iteration 2 Plan](wiki/Iteration-2-Plan)
