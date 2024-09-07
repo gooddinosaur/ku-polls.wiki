@@ -15,3 +15,7 @@ In this iteration, users must log in before voting, with each authenticated user
 * When a user submits a vote there is visual confirmation of his vote, such as a message on the results page “Your vote for "Nissan" has been recorded”.
 * A visitor can now login and logout on any page.
 ## Acceptance Criteria
+* Users can login and logout on any page with no errors or crashes.
+* Authenticated users can vote for only 1 choice per question, change his/her vote, and can see the results of each question without any error or crash.
+* The detail page shows the previous vote of a user, and when user commits a vote there is a confirmation message of voting.
+
