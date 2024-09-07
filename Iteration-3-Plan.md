@@ -4,9 +4,14 @@ In this iteration, users must log in before voting, with each authenticated user
 * Users now need to log in first before voting.
 * Authenticated users can now only vote for 1 choice per poll.
 * The user's new vote will replace the previous vote.
-* Make visitors can login or logout.
-* Make visitors can login or logout on any page.
+* Make visitors can login and logout.
+* Make visitors can login and logout on any page.
 * Show a message when the user vote successfully to confirm that the vote is complete.
 ## Features
-
+* A visitor must authenticate in order to submit a vote or change his vote.
+* An authenticated user gets only 1 vote per poll.
+* A user can change his vote on a poll during the voting period and his new vote replaces his old vote.
+* If a user selects a poll he already voted on, the list of choices shows which choice he/she previously selected.
+* When a user submits a vote there is visual confirmation of his vote, such as a message on the results page “Your vote for "Nissan" has been recorded”.
+* A visitor can now login and logout on any page.
 ## Acceptance Criteria
