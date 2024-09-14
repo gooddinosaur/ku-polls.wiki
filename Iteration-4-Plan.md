@@ -7,9 +7,9 @@ The objective of this iteration is to produce a good quality app that others can
 * Revised `README.MD` to has a link to `Installation.md`
 * Installation.md now includes steps to install and run the application.
 * Created 3 data files
-  * Data for Question and Choices only (no Votes): polls-v4.json
-  * Data for Votes: votes-v4.json
-  * Data for Users: users.json
+  * Data for Question and Choices only (no Votes) : `polls-v4.json`
+  * Data for Votes : `votes-v4.json`
+  * Data for Users : `users.json`
 
 ## Features
 
