@@ -1,7 +1,7 @@
 ## Iteration 1 Domain Model
-![](https://ibb.co/f0dTfGX)
+![Iter1](https://github.com/user-attachments/assets/f4383c67-9c29-42b8-8575-956fa881c2ac)
 ## Iteration 3 Domain Model
-![](https://media.discordapp.net/attachments/1155455806628704307/1281854111108567111/ku_poll_domain_class_diagram.png?ex=66dd3b2b&is=66dbe9ab&hm=3a5ae3bc260dd7b2a0211f84af0669dd6ce9bef1d397b101ebeadc5509f0553f&=&format=webp&quality=lossless)
+![Iter3](https://github.com/user-attachments/assets/fd3faef0-df1d-4932-87c8-0fdbb1591e6e)
 ```
 def vote(self):
     """return the votes for this choice"""
