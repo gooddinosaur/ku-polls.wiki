@@ -1,6 +1,6 @@
 Welcome to the ku-polls wiki!
 ## Documents
-- [Vision Statement](wiki/Vision-Statement)
+- [Vision and Scope](wiki/Vision-and-Scope)
 - [Requirements](wiki/Requirements)
 - [Project Plan](wiki/Project-Plan)
 - [Domain Model](wiki/Domain-Model)
